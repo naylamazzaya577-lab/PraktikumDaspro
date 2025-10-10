@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
 public class switch21 {
-
     int semester;
     
     public static void main(String[] args) {
@@ -30,7 +29,7 @@ public class switch21 {
             System.out.println("KRS Semester 6 ditampilkan");
             break;
         case 7 :
-            System.out.println("KRS Semester 1 ditampilkan");
+            System.out.println("KRS Semester 7 ditampilkan");
             break;
         case 8 :
             System.out.println("KRS Semester 8 ditampilkan");
